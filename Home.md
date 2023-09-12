@@ -24,7 +24,7 @@ UIに最適化された、専用のIn-houseAPIであれば、そのまま使用�
 ### `@FormUrlEncoded`を使ってBodyを送信する場合は`@Body(nullToAbsent: true)`を必ず使用する
 前提として、`Content-Type: application/x-www-form-urlencoded`でリクエストを送信する場合、各エンドポイントごとに`@FormUrlEncoded()`を付与する必要がある。
 
-`@FormUrlEncoded()`を付与しているエンドポイントのRequestクラスにnullableのフィールドが含まれているとBodyが下記のようになってしまう。
+`@FormUrlEncoded()`を付与しているエンドポイントのRequestクラスにnullableのフィールドが含まれているとBodyが下記のようになってしまうためである。
 
 ```
 x=x&y&z=z
