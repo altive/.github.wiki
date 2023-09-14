@@ -1,6 +1,4 @@
-# Git commits
-
-## Commit message
+# Commit message
 
 [Conventional commit](https://www.conventionalcommits.org) を採用しています。
 
