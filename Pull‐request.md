@@ -1,5 +1,4 @@
 # Pull-requestのレビュー
-GitLabでは、Merge requestになります。
 
 ## バッジを使いコメントのカテゴリーを示す
 
