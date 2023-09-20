@@ -1,3 +1,28 @@
+# 前提
+`GET`, `PUT`, `DELETE`, `HEAD`, `OPTIONS`, `TRACE` は冪等であるべき。  
+`POST`, `PATCH`, `CONNECT` は冪等ではない。
+
+# 命名
+原則、APIエンドポイントへ送信するリクエストボディ用のモデルクラスを作成する。  
+`{HTTPメソッド}{目的語}Request` とする。
+
+* GetUserProfileRequest
+* PostCommentRequest
+* DeleteCommentRequest
+* PatchSettingsRequest
+* PutMyProfileRequest
+
+原則、APIエンドポイントで取得できるレスポンスデータのモデルクラスを作成する。  
+`{HTTPメソッド}{目的語}Response` とする。
+
+* GetUserProfileResponse
+* PostCommentResponse
+* DeleteCommentResponse
+* PatchSettingsResponse
+* PutMyProfileResponse
+
+ただし、実際のHTTPメソッドが不適切である場合（取得や削除をPOSTで行ってしまっているなど）、期待値となるHTTPメソッドを使用して命名する。
+
 # Dio
 
 # Retrofit
