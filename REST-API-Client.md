@@ -3,6 +3,9 @@
 `POST`, `PATCH`, `CONNECT` は冪等ではない。
 
 # 命名
+
+## Request body
+
 原則、APIエンドポイントへ送信するリクエストボディ用のモデルクラスを作成する。  
 `{HTTPメソッド}{目的語}Request` とする。
 
@@ -11,6 +14,8 @@
 * DeleteCommentRequest
 * PatchSettingsRequest
 * PutMyProfileRequest
+
+## Response data
 
 原則、APIエンドポイントで取得できるレスポンスデータのモデルクラスを作成する。  
 `{HTTPメソッド}{目的語}Response` とする。
@@ -21,7 +26,10 @@
 * PatchSettingsResponse
 * PutMyProfileResponse
 
-ただし、実際のHTTPメソッドが不適切である場合（取得や削除をPOSTで行ってしまっているなど）、期待値となるHTTPメソッドを使用して命名する。
+## 例外
+
+* 実際のHTTPメソッドが不適切である場合（取得や削除をPOSTで行ってしまっているなど）、期待値となるHTTPメソッドを使用して命名する。
+* レスポンスがListJSONの場合は、レスポンスデータ用のモデルクラスを作らくても良い
 
 # Dio
 
