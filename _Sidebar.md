@@ -9,5 +9,6 @@
 * [Pull request](./Pull-request)
 
 ## Flutter
+* [Navigater](./Navigater)
 * [Riverpod](./Riverpod)
 * [REST Api Client](./REST-Api-Client)
