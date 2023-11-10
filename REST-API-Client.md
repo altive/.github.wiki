@@ -7,13 +7,13 @@
 ## Request body
 
 原則、APIエンドポイントへ送信するリクエストボディ用のモデルクラスを作成する。  
-`{HTTPメソッド}{目的語}Request` とする。
+`{HTTPメソッド}{目的語}RequestBody` とする。
 
-* GetUserProfileRequest
-* PostCommentRequest
-* DeleteCommentRequest
-* PatchSettingsRequest
-* PutMyProfileRequest
+* GetUserProfileRequestBody
+* PostCommentRequestBody
+* DeleteCommentRequestBody
+* PatchSettingsRequestBody
+* PutMyProfileRequestBody
 
 ## Response data
 
