@@ -17,14 +17,14 @@
 
 ## Response data
 
-原則、APIエンドポイントで取得できるレスポンスデータのモデルクラスを作成する。  
-`{HTTPメソッド}{目的語}Response` とする。
+原則、APIエンドポイントで取得できるレスポンスボディのモデルクラスを作成する。  
+`{HTTPメソッド}{目的語}ResponseBody` とする。
 
-* GetUserProfileResponse
-* PostCommentResponse
-* DeleteCommentResponse
-* PatchSettingsResponse
-* PutMyProfileResponse
+* GetUserProfileResponseBody
+* PostCommentResponseBody
+* DeleteCommentResponseBody
+* PatchSettingsResponseBody
+* PutMyProfileResponseBody
 
 ## 例外
 
