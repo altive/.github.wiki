@@ -2,6 +2,28 @@
 ### Notifierの命名は末尾に State をつける
 Statefulである(Async)NotifierProviderか、それ以外のStatelessであるプロバイダかを瞬時に名前から見分けられるため。
 
+## プロバイダの無効化（Invalidate）
+プロバイダを無効化(ref.invalidate)するとき、複数のプロバイダを無効化したい場合がある。
+その場合はメソッドを定義し、その中で複数のプロバイダを無効化するようにする。
+
+また、特定の操作後に無効化を実行したい場合は、Viewではなく特定の操作を行うメソッド内で無効化のメソッドを呼び出す。
+
+```dart
+// 副作用のあるコマンドメソッド
+Future<void> postEventReport() async {
+  // イベントレポートを投稿する処理
+  await post();
+  // ここで無効化を実行する
+  _invalidateEventData();
+}
+// 複数の無効化をまとめたメソッド（必要に応じてID等の引数を渡す）
+void _invalidateEventData() {
+  ref
+      ..invalidate(some1provider)
+      ..invalidate(some2provider);
+}
+```
+
 ## その他
 ### 原則、UIのみで使用する場合はClassを作らず、Recordを使用する
 UIのみで使用するものの場合、Classを定義するコストがメリットを上回らないため。
