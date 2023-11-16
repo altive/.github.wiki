@@ -1,6 +1,7 @@
 ## 命名規則
 ### Notifierの命名は末尾に State をつける
-Statefulである(Async)NotifierProviderか、それ以外のStatelessであるプロバイダかを瞬時に名前から見分けられるため。
+- `ref.watch(someStateProvider)` でStateが、 `ref.watch(someStateProvider.notifier)` でNotifierが取得でき、直感的であるため。
+- Statefulである(Async)NotifierProviderか、それ以外のStatelessであるプロバイダかを瞬時に名前から見分けられるため。
 
 ## プロバイダの無効化（Invalidate）
 プロバイダを無効化(ref.invalidate)するとき、複数のプロバイダを無効化したい場合がある。
